@@ -9,8 +9,8 @@
 ## 1.4. Scope
 ## 1.5. Definitions
 ## 1.6. User stories
-Users can create a project of projects and include persons.
-Users can link the project with a calendar.
+####Users can create a project of projects and include persons.
+####Users can link the project with a calendar.
 Users can implement a percent bar to follow the process of the members of a project.
 Users can create a task table.
 Users can put a background image for the table.
