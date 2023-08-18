@@ -24,19 +24,19 @@ Share an invite link: it must be an option that creates a link (an algorithm wou
 Technical support zone, like an instruction manual: the idea of this is to implement a space arranged for the user, investigate and understand the use of the application as it is.
 Just to mention other features, we will list them here:
 
-*Create a project of projects and include persons.
-*Link the project with a calendar.
-*Implement a percent bar to follow the process of the members of a project.
-*Create a task table.
-*Put a background image for the table
-*Create a limit of delivery time, to do a task.
-*Add notes to a task.
-*Delete task.
-*Delete someone from the project.
-*Change the limit time to do a task.
-*Change the people who are assigned to a task.
-*Create your account with a social media or mail (facebook, gmail, outlook)
-*When the task is 100%  move on status approval and someone with a higher role needs to verify the task.
+* Create a project of projects and include persons.
+* Link the project with a calendar.
+* Implement a percent bar to follow the process of the members of a project.
+* Create a task table.
+* Put a background image for the table
+* Create a limit of delivery time, to do a task.
+* Add notes to a task.
+* Delete task.
+* Delete someone from the project.
+* Change the limit time to do a task.
+* Change the people who are assigned to a task.
+* Create your account with a social media or mail (facebook, gmail, outlook)
+* When the task is 100%  move on status approval and someone with a higher role needs to verify the task.
 *Have a view of the stats of work.
 
 
