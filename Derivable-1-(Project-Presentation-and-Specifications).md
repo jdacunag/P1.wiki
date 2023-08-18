@@ -18,9 +18,13 @@ The settings do not set up a separate page as they are small and are displayed i
 Here we will list a bunch of ideas about what the user can display and perform in the web application, in order to have a repertoire of how our project will be structured.
 
 Settings: the application will have an option at the corners of the web page which allows the user to edit the configuration of some characteristics, which could be classified from interface design, controls and keyboard configuration, language, animations, info and data registration edition, etc. 
+
 Create a project: this is the main functionality of the application. For more simplicity and accessibility there will be an option like in the middle of the web page to do this action.     
-Create management roles: the application must permit the user to implement an organization structure in order to have a hierarchy of roles in the development of a project. Some examples of roles that could exist on the application could be project leader, project co-leader, project revisor or project tester, project member, and many others.       
+
+Create management roles: the application must permit the user to implement an organization structure in order to have a hierarchy of roles in the development of a project. Some examples of roles that could exist on the application could be project leader, project co-leader, project revisor or project tester, project member, and many others.
+       
 Share an invite link: it must be an option that creates a link (an algorithm would create it) in order to share with the member of the project easily and dynamically.     
+
 Technical support zone, like an instruction manual: the idea of this is to implement a space arranged for the user, investigate and understand the use of the application as it is.
 Just to mention other features, we will list them here:
 
