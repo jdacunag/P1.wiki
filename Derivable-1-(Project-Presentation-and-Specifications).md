@@ -32,9 +32,9 @@ but tiny and the background have personalization by preferences of the user.
 
 ## 2.2. Functions sketch
 The functionality of the main page that the user will have in technical terms, we have planned it as follows (here we’re not going to enunciate all the functionalities of the app):
-When the user gets into the settings, a new page will be displayed which will have all the information and the functionalities of that action, also if the user makes a change of settings it will be saved in the database so that change can be carried out.
-When the user creates a new project, it will display an interface for them to edit the configurations of that project. Additionally, a space will be created in the database, and the software code will enable the website to be functional with this.
-When the user decides to share a link to join a project, we will have an implemented algorithm to create this link and ensure that it is accurate in connecting them to the intended project they want to join. Additionally, the user will enter the creator's project database to become attached to it.
+* When the user gets into the settings, a new page will be displayed which will have all the information and the functionalities of that action, also if the user makes a change of settings it will be saved in the database so that change can be carried out.
+* When the user creates a new project, it will display an interface for them to edit the configurations of that project. Additionally, a space will be created in the database, and the software code will enable the website to be functional with this.
+* When the user decides to share a link to join a project, we will have an implemented algorithm to create this link and ensure that it is accurate in connecting them to the intended project they want to join. Additionally, the user will enter the creator's project database to become attached to it.
 
 These are just a few of the technical functionalities that the web application we are developing contains. Many more will be added to achieve the planned objective
 
