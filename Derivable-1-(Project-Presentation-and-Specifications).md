@@ -3,9 +3,9 @@
 ### 1.1.1. General objectives
 The project that we´re going to develop, build and implementate it’s based on a web application that enables every kind of user who needs to acquire a tool that allows an easy and versatile way to administer and manage projects with no limits. 
 ### 1.1.2. Specific Objectives
-*To provide a tool to someone who it's not in the software world, and wants to work in personal projects, or in group projects, and not only someone individually, but could be used by big companies that does not have a deep approach with software or other apps that works as project management also help teachers or managers monitor whether projects are working properly and how efficient workers or students are, our project its about to make the easiest way to manage a project.
-*To generate a simplified interface to the understanding of all the users, regardless of their prior knowledge.
-*To provide to the user a space as a briefcase, with all that the user needs for projects, meetings, works, etc.
+* To provide a tool to someone who it's not in the software world, and wants to work in personal projects, or in group projects, and not only someone individually, but could be used by big companies that does not have a deep approach with software or other apps that works as project management also help teachers or managers monitor whether projects are working properly and how efficient workers or students are, our project its about to make the easiest way to manage a project.
+* To generate a simplified interface to the understanding of all the users, regardless of their prior knowledge.
+* To provide to the user a space as a briefcase, with all that the user needs for projects, meetings, works, etc.
 ## 1.2. Main goal
 Our main goal that we are aiming to achieve with TaskHub application is to integrate a dynamic and accessible tool, not only to software developers and programmers, but to everyone that needs to organize, arrange and support a project. Our project will be characterized by a simple interface with a simplified utility in order to not complicate the users who access the application.
 ## 1.3. Product overview
