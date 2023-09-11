@@ -97,6 +97,7 @@ TaskHub will need to comply with government regulations and policies related to 
 TaskHub may require interfaces with other software applications, such as email tools, cloud storage systems, or existing project management software. These interfaces must be designed to ensure efficient and seamless communication
 
 **Parallel Operation:** 
+
 If TaskHub is used in environments where multiple instances run in parallel, it should be designed to handle this situation effectively, avoiding conflicts and ensuring uninterrupted operation.
 
 **Audit Functions:** 
@@ -144,8 +145,76 @@ TaskHub's user interface must be designed with consideration for users' physical
 
 * **Web application:** a web application is software that runs in the web browser. Businesses have to exchange information and provide services remotely.
 
+# 2. References
+We were investigating different models of interfaces in two kinds of ways. First of all, we search websites which have the organization and design that we are looking for, in addition to the characteristics already mentioned such as simplicity, accessibility, etc. We figured out that websites like “Lucidchart” contain all those characteristics that we are looking for in our project, and we want to implement something similar as a base.
 
-## 1.6. User stories
+[[figs/P1IMAGEN.png]]
+
+On the other hand, we were investigating some website pages that could be similar to the prototype that we’re planning, but those websites we believe aren't that simple for those normal users that aren’t in the software world. Websites like Trello and Atlassian, are some examples of models that we have in mind as a base of our project, and then we considered them as competition on the market in that matter.
+
+* https://trello.com/
+
+* http://www.atlassian.com/
+
+# 3. Specific Requirements
+Here we will present the requirements of the project, in order to show the usability and organization of what would develop in TaskHub.
+
+## 3.1. External Interfaces
+
+### 3.1.1. User Interface
+**Description of Purpose:** provides users with an interactive platform to interact with TaskHub, enabling them to efficiently manage projects, tasks, and roles, plus the additive actions that they would do, such as configure the interface and functionalities, login and register, and many others.
+
+**Source of Input or Destination of Output:** input from the user and output to the user.
+
+**Timing:** the user interface must respond quickly and effectively to user actions to provide a seamless user experience.
+
+**Relationships to Other Inputs/Outputs:** it relates to the internal processing logic and the system's database, all this will be developed scalable, in order to have the main dashboard (home) and around this the branches of the other interfaces and dashboards.
+
+**Screen Formats/Organization:** it should present information clearly and organizedly, displaying tasks, roles, and project progress, also the functionalities must be the correct of what is presented. 
+
+**Window Formats/Organization:** it may include multiple windows or panels to display information and facilitate navigation.
+Data Formats: it should handle data formats compatible with project management operations.
+
+**Command Formats:** it should support commands for creating, editing, and managing tasks and projects, in order to versatility and optimization.
+
+**End Messages:** it should provide confirmation and status messages after the user takes actions in the interface, presented as windows or just messages.
+
+### 3.1.2. Cloud Storage System
+**Description of Purpose:** allows TaskHub to access and store project and user data in a cloud storage system to facilitate collaboration and data retrieval.
+
+**Source of Input or Destination of Output:** input from TaskHub to the cloud storage system and output from the cloud to TaskHub.
+
+**Timing:** it must ensure real-time data synchronization to maintain project data integrity.
+
+**Relationships to Other Inputs/Outputs:** it directly relates to read and write operations of project data.
+
+**Screen Formats/Organization:** if we want to give a body to the cloud storage of TaskHub, we have to consider that we will work with SQLite, so this format will be delivered in collections of tables that contain the data.
+
+**Data Formats:** it must follow data formats compatible with the cloud storage system.
+
+**Command Formats:** it should include commands for uploading, downloading, and synchronizing data with the cloud storage.
+
+**End Messages:** it should provide confirmation and status messages after cloud storage operations.
+
+### 3.1.3. Notification System
+
+**Description of Purpose:** enables TaskHub to send notifications and alerts to users to inform them about changes in projects, tasks, or roles.
+
+**Source of Input or Destination of Output:** output from TaskHub to the notification system and input from the notification system to TaskHub.
+
+**Timing:** it must ensure timely delivery of notifications to users.
+
+**Relationships to Other Inputs/Outputs:** it relates to specific events within the TaskHub system.
+
+**Screen Formats/Organization:** this format will be dynamically for the dispositive that the user has to work with TaskHub.
+
+**Data Formats:** it should support data formats for notification content.
+
+**End Messages:** it should provide clear and relevant notification messages to users.
+
+## 3.2. Functions
+Here we will show which are there things that the user could do in TaskHub.
+
 * Users can create a project of projects and include persons.
 * Users can link the project with a calendar.
 * Users can implement a percent bar to follow the process of the members of a project.
@@ -160,23 +229,92 @@ TaskHub's user interface must be designed with consideration for users' physical
 * Users can create their account with social media or email (Facebook, Gmail, Outlook).
 * When the task is 100%, the user can move it to status approval, and someone with a higher role needs to verify the task.
 * Users can have a view of the stats of work.
+* Users could access the configuration interface, for editing the usage, aspect and accessibility of the different things in TaskHub.
+* The users which manage a project could change the role that a participant of it had at first.
+* Users can access the projects they are added to or involved in directly from the main dashboard.
+* Users could exit from a project.
+* Users can consult the TaskHub user manual or the FAQ section for its use.
+* In a future implementation, users would create an account for TaskHub, using an e-mail, phone number, etc.
+* In a future implementation, users would access their accounts in TaskHub, in order to save the projects there.
+* In a future implementation, users would have access to a chat with the participants of a project, in order to improve the communication.
 
-# 2. References
-We were investigating different models of interfaces in two kinds of ways. First of all, we search websites which have the organization and design that we are looking for, in addition to the characteristics already mentioned such as simplicity, accessibility, etc. We figured out that websites like “Lucidchart” contain all those characteristics that we are looking for in our project, and we want to implement something similar as a base.
+## 3.3. Usability requirements.
+* The main dashboard of Taskhub, must load in approximately less than 3 seconds, in order to guarantee efficiency and optimization of the interfaces.
 
+* When creating a project, all the tools and options must be deployed correctly and in minimum time, and also that each of them is what it indicates in its name.
 
-## 2.1. Interfaces sketch
-Will have a side panel with all settings and have in the middle of the screen have kind card layouts with all the projects and in the upper part of the layouts settings of the project.
-Inside the project page will see and add to create layouts with the task and  side panel too
-but tiny and the background have personalization by preferences of the user.
+* TaskHub must be available to the users 99% of the time, because there will be maintenance, corrections, updates and many other things.
 
-## 2.2. Functions sketch
-The functionality of the main page that the user will have in technical terms, we have planned it as follows (here we’re not going to enunciate all the functionalities of the app):
-* When the user gets into the settings, a new page will be displayed which will have all the information and the functionalities of that action, also if the user makes a change of settings it will be saved in the database so that change can be carried out.
-* When the user creates a new project, it will display an interface for them to edit the configurations of that project. Additionally, a space will be created in the database, and the software code will enable the website to be functional with this.
-* When the user decides to share a link to join a project, we will have an implemented algorithm to create this link and ensure that it is accurate in connecting them to the intended project they want to join. Additionally, the user will enter the creator's project database to become attached to it.
+* When a project is saved at the database of TaskHub, any information and implementation must not be lost or changed.
 
-These are just a few of the technical functionalities that the web application we are developing contains. Many more will be added to achieve the planned objective
+* In order to bring stability and cleanliness, the web application must not be down when a user is working on a project or doing something in TaskHub.
+
+## 3.4. Performance requirements
+### 3.4.1. Static Performance
+**Number of Supported Terminals:** TaskHub must be capable of accommodating a specific number of simultaneous access terminals, ensuring high accessibility of the user interface even under peak load conditions, we will develop this having in mind the limitations of software, hardware, etc.
+
+**Number of Simultaneous Users Supported:** TaskHub should handle a defined number of users accessing the system simultaneously, without significant degradation in performance. 
+
+**Amount and Type of Information to Be Handled:** the quantity and type of information that TaskHub needs to handle should be specified, including the number of projects, tasks, roles, and related data.
+
+### 3.4.2. Dynamic Performance
+**Number of Transactions:** TaskHub should be able to handle a specified number of transactions per unit of time under normal workload conditions, ensuring an efficient response to user requests.
+
+**Number of Tasks:** the maximum number of tasks that TaskHub can process simultaneously should be defined to ensure effective project management for complex projects, all this without affecting the effectiveness.
+
+**Amount of Data to Be Processed:** the quantity of data that TaskHub needs to process in terms of storage and information transfer should be specified for both normal and peak workload conditions.
+
+### 3.4.3. Agility Performance
+TaskHub must provide real-time responses for critical user requests, such as instant project information updates and notifications of significant changes.
+
+The system should ensure that the average response time for these requests does not exceed a specific threshold, for example, less than one second.
+
+### 3.4.4. Security Performance
+TaskHub must maintain a high level of security, including the protection of confidential data and prevention of unauthorized access.
+
+The system should be able to withstand common cyberattacks and maintain data integrity, with the ability to detect and block intrusions efficiently.
+
+### 3.4.5. Scalability Performance:
+TaskHub must be scalable to accommodate future growth in terms of users, projects, and data.
+
+It should be capable of handling a specific increase in workload without a significant decrease in performance, measured in terms of concurrent users and data volume handled.
+
+## 3.5. Logical database requirements
+We will propose the logical database requirements that we think are appropriated for our project.  These logical database requirements establish how key information will be handled and protected in TaskHub, including its type, usage, relationships, integrity, and retention.
+
+### 3.5.1. Types of Information for Various Functions
+TaskHub should store and manage various types of information, such as project details, tasks, roles, users, and activity records. Project and task information is used frequently, while activity records are updated in real-time.
+
+For the correct use of the tools of TaskHub, only authorized users should be able to access, create, modify, and delete records related to their projects and assigned tasks.
+
+### 3.5.2. Data Entities and Their Relationships
+TaskHub must define key data entities, such as Project, Task, User, and Role, and establish relationships between them. Those relationships are used to determine task assignments to roles and users, which occurs frequently in project management.
+
+### 3.5.3. Integrity Constraints
+The TaskHub database must enforce integrity constraints to ensure data consistency and accuracy, such as primary and foreign key constraints.
+
+Here, only authorized users and the system can perform operations that affect the integrity of the database.
+
+### 3.5.4. Data Retention Requirements
+TaskHub must establish data retention requirements to determine how long information is retained in the database, especially activity records.
+
+The users and the system must comply with data retention requirements by archiving or deleting records.
+
+### 3.5.5. Frequency of Use for Sensitive Information
+For sensitive information, such as user data and passwords, TaskHub must enforce access restrictions and encryption.
+
+Only authorized users and the system have access to sensitive information, and additional security measures like two-factor authentication are required.
+
+## 3.6. Design Constraints
+TaskHub must incorporate an existing legacy system element as part of its design to ensure continuity with previously implemented systems. This integration is done to leverage past investments in systems and existing data, avoiding duplication of efforts and unnecessary costs.
+
+Furthermore, TaskHub must maintain certain critical data in an accessible online repository. This measure ensures the availability and accessibility of information at all times, which is crucial for real-time functionality and decision-making, we are going to call this “Online repository Data maintenance”.
+
+Then, the system must comply with applicable regulatory standards in data management and user privacy. Compliance with regulations, such as those related to personal data protection, is essential to ensure the legality and security of system operations.
+
+In terms of design, TaskHub must operate within the budgetary and resource limits allocated for the project. These limitations are fundamental to ensure that the project remains within a predefined economic and resource framework.
+
+Lastly, TaskHub must be compatible with specific platforms (React and Django in our case), such as operating systems and web browsers, based on user needs. This ensures that TaskHub is accessible to a wide range of users who may use different systems and browsers.
 
 ## 2.3. Tools sketch
 For the development and build of our project, TaskHub, we are going to use a programming language easy to understand, well optimized and scalable. Then, we will work with a non-structured database to store the user information and the recordings more dynamically, we are going to use React as framework tool its a plus that we want to add, for the interface and visual we are going to use tools that match and could be used easily with the others, as Django.
@@ -187,17 +325,3 @@ For the development and build of our project, TaskHub, we are going to use a pro
 * Html
 * Django
 * Css
-
-# 3. References
-## 3.1. Definitions References
-We take the definitions and the meanings of some concepts from this pages and websites:
-* https://aws.amazon.com/es/what-is/web-application/#:~:text=Una%20aplicaci%C3%B3n%20web%20es%20un,proporcionar%20servicios%20de%20forma%20remota.}
-* https://asana.com/es/resources/project-administrator
-* https://pro.arcgis.com/es/pro-app/latest/help/tasks/whatistask.htm
-
-## 3.2. Modeling planting references
-We were investigating different models of interfaces in two kinds of ways. First of all, we search websites which have the organization and design that we are looking for, in addition to the characteristics already mentioned such as simplicity, accessibility, etc. We figured out that websites like “Lucidchart” contain all those characteristics that we are looking for in our project, and we want to implement something similar as a base.
-
-On the other hand, we were investigating some website pages that could be similar to the prototype that we’re planning, but those websites we believe aren't that simple for those normal users that aren’t in the software world. Websites like Trello and Atlassian, are some examples of models that we have in mind as a base of our project, and then we considered them as competition on the market in that matter.
-* https://trello.com/ 
-* http://www.atlassian.com/
