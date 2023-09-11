@@ -156,6 +156,8 @@ On the other hand, we were investigating some website pages that could be simila
 
 * http://www.atlassian.com/
 
+Then, we designed a sketch of the main dashboard of our web application, so we will took this as a reference in order to, based on this model develop the other functionalities, characteristics and tools.
+
 # 3. Specific Requirements
 Here we will present the requirements of the project, in order to show the usability and organization of what would develop in TaskHub.
 
