@@ -24,23 +24,31 @@ TaskHub is designed to operate within the broader context of project management 
  
 ### 1.3.1. Product Perspective
 TaskHub is a software application designed to offer versatility, optimization, and inclusiveness of various roles, tasks, skills, and knowledge. It is intended for use in projects that users have in mind and wish to design.
-**Requirements of the Larger System**
-While TaskHub is a standalone application, it may be part of a broader project management tools ecosystem. The requirements of that larger system should be considered when designing and developing TaskHub to ensure interoperability and smooth integration with software, hardware, libraries, AIs, IOTs, and many others.
-Interfaces with the Larger System: 
-We will identify key interfaces between TaskHub and other components of the larger system, such as collaboration tools, data storage systems, or any other software related to project management.
-Block Diagram: 
-We will create a block diagram showing the main components of the larger system, how they interconnect, and the external interfaces that TaskHub will use to interact with these components.
 
- How TaskHub will operate:
-System Interfaces: TaskHub must effectively communicate with other systems and tools within the project management environment. The main goal of our project as we said is that the web application will be as simplified as possible for the accessibility of every kind of user.
-User Interfaces: TaskHub's user interface will be designed to be straightforward to ensure accessibility and ease of use for all users, regardless of their technical expertise. In general terms, the first thing that the user will see when getting into TaskHub is a dashboard with the option of creating a new project or seeing the projects that already exist, and then a button on the up corner to access the configuration of the system.
-Hardware Interfaces: Minimum hardware requirements will be specified to efficiently run TaskHub because almost the whole development will be implemented on software technologies, but in order to bring innovation and a new experience for the user there is a chance for working with stuff like IOTs, AIs,  
-Software Interfaces: TaskHub may require integrations with other software or APIs to extend its functionality, we are looking to integrate all these software tools correctly and optimum; so those tools that give this characteristics are React, SQLite, as an example. Then, for the better quality of our project, we could consider some libraries, APIs and documentations from data analytics softwares, ChatGPT and many more.
-Communication Interfaces: TaskHub must support effective communication between users and other project management applications. It is very important to provide means for all entities working on a taskhub project to communicate efficiently with each other.
+**Requirements of the Larger System**: while TaskHub is a standalone application, it may be part of a broader project management tools ecosystem. The requirements of that larger system should be considered when designing and developing TaskHub to ensure interoperability and smooth integration with software, hardware, libraries, AIs, IOTs, and many others.
 
-Memory: Memory requirements will be established to ensure optimal TaskHub performance.
-Operations: We will describe how TaskHub will function in users' daily operations and how it will adapt to different roles and workflows
-Site Adaptation Requirements: Site adaptation requirements will be considered if TaskHub is implemented in different environments or platforms.
+**Interfaces with the Larger System:** we will identify key interfaces between TaskHub and other components of the larger system, such as collaboration tools, data storage systems, or any other software related to project management.
+
+**Block Diagram:** we will create a block diagram showing the main components of the larger system, how they interconnect, and the external interfaces that TaskHub will use to interact with these components.
+
+
+** How TaskHub will operate:**
+
+**System Interfaces:** TaskHub must effectively communicate with other systems and tools within the project management environment. The main goal of our project as we said is that the web application will be as simplified as possible for the accessibility of every kind of user.
+
+**User Interfaces:** TaskHub's user interface will be designed to be straightforward to ensure accessibility and ease of use for all users, regardless of their technical expertise. In general terms, the first thing that the user will see when getting into TaskHub is a dashboard with the option of creating a new project or seeing the projects that already exist, and then a button on the up corner to access the configuration of the system.
+
+**Hardware Interfaces:** minimum hardware requirements will be specified to efficiently run TaskHub because almost the whole development will be implemented on software technologies, but in order to bring innovation and a new experience for the user there is a chance for working with stuff like IOTs, AIs, etc.
+
+**Software Interfaces:** TaskHub may require integrations with other software or APIs to extend its functionality, we are looking to integrate all these software tools correctly and optimum; so those tools that give this characteristics are React, SQLite, as an example. Then, for the better quality of our project, we could consider some libraries, APIs and documentations from data analytics softwares, ChatGPT and many more.
+
+**Communication Interfaces:** TaskHub must support effective communication between users and other project management applications. It is very important to provide means for all entities working on a taskhub project to communicate efficiently with each other.
+
+**Memory:** memory requirements will be established to ensure optimal TaskHub performance, in order to process all the stuff correctly.
+
+**Operations:** we will describe how TaskHub will function in users' daily operations and how it will adapt to different roles and workflows.
+ 
+**Site Adaptation Requirements:** Site adaptation requirements will be considered if TaskHub is implemented in different environments or platforms, at the moment we are only considering the software and hardware things that we already mentioned.
 
 ### 1.3.2. Accessibility
 Here we will list a bunch of ideas about what the user can display and perform in the web application, in order to have a repertoire of how our project will be structured.
