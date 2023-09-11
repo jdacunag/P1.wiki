@@ -148,7 +148,7 @@ TaskHub's user interface must be designed with consideration for users' physical
 # 2. References
 We were investigating different models of interfaces in two kinds of ways. First of all, we search websites which have the organization and design that we are looking for, in addition to the characteristics already mentioned such as simplicity, accessibility, etc. We figured out that websites like “Lucidchart” contain all those characteristics that we are looking for in our project, and we want to implement something similar as a base.
 
-[[figs/P1Imagen.png]]
+[[figs/P1IMAGEN.png]]
 
 On the other hand, we were investigating some website pages that could be similar to the prototype that we’re planning, but those websites we believe aren't that simple for those normal users that aren’t in the software world. Websites like Trello and Atlassian, are some examples of models that we have in mind as a base of our project, and then we considered them as competition on the market in that matter.
 
@@ -157,6 +157,7 @@ On the other hand, we were investigating some website pages that could be simila
 * http://www.atlassian.com/
 
 Then, we designed a sketch of the main dashboard of our web application, so we will took this as a reference in order to, based on this model develop the other functionalities, characteristics and tools.
+
 [[figs/TaskHubMainDashboardSK1.jpeg]]
 
 # 3. Specific Requirements
