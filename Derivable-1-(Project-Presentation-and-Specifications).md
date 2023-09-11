@@ -50,42 +50,101 @@ TaskHub is a software application designed to offer versatility, optimization, a
  
 **Site Adaptation Requirements:** Site adaptation requirements will be considered if TaskHub is implemented in different environments or platforms, at the moment we are only considering the software and hardware things that we already mentioned.
 
-### 1.3.2. Accessibility
-Here we will list a bunch of ideas about what the user can display and perform in the web application, in order to have a repertoire of how our project will be structured.
+### 1.3.2. Product functions
+TaskHub provides tools and functionalities that empower users to make data-driven decisions, allocate resources effectively, and stay on top of project timelines.
 
-Settings: the application will have an option at the corners of the web page which allows the user to edit the configuration of some characteristics, which could be classified from interface design, controls and keyboard configuration, language, animations, info and data registration edition, etc. 
+In terms of conditions, TaskHub operates within specific conditions that shape its development and functionality. One key condition is user accessibility. TaskHub is meticulously designed to be accessible to a broad user base, with the aim of promoting ease of use and adoption across various industries and sectors. This inclusivity is a foundational condition, ensuring that the system serves as a valuable tool for a wide array of users.
+Integration is another crucial condition. TaskHub must seamlessly integrate with other project management tools and software to ensure compatibility within the larger ecosystem. This condition necessitates thorough testing and interoperability checks to guarantee that TaskHub can function harmoniously within diverse software environments.
 
-Create a project: this is the main functionality of the application. For more simplicity and accessibility there will be an option like in the middle of the web page to do this action.     
+Resource requirements form another essential condition. TaskHub's performance is influenced by hardware and memory constraints, necessitating efficient operation within these limitations. Developers must strike a balance between functionality and resource efficiency to deliver a responsive and robust system.
 
-Create management roles: the application must permit the user to implement an organization structure in order to have a hierarchy of roles in the development of a project. Some examples of roles that could exist on the application could be project leader, project co-leader, project revisor or project tester, project member, and many others.
-       
-Share an invite link: it must be an option that creates a link (an algorithm would create it) in order to share with the member of the project easily and dynamically.     
+Effective communication is a critical condition as well. TaskHub must facilitate seamless data exchange and user interactions with other systems. Ensuring that users can easily collaborate and communicate within the application while maintaining compatibility with external communication tools is a priority condition for its success.
 
-Technical support zone, like an instruction manual: the idea of this is to implement a space arranged for the user, investigate and understand the use of the application as it is.
-Just to mention other features, we will list them here:
+TaskHub also faces constraints that impact its development and operation. Budgetary constraints are a paramount consideration. Development and maintenance of TaskHub must adhere to budgetary limitations to ensure its long-term sustainability. This constraint requires careful resource allocation and cost management throughout the project's lifecycle.
 
-* Create a project of projects and include persons.
-* Link the project with a calendar.
-* Implement a percent bar to follow the process of the members of a project.
-* Create a task table.
-* Put a background image for the table
-* Create a limit of delivery time, to do a task.
-* Add notes to a task.
-* Delete task.
-* Delete someone from the project.
-* Change the limit time to do a task.
-* Change the people who are assigned to a task.
-* Create your account with a social media or mail (facebook, gmail, outlook)
-* When the task is 100%  move on status approval and someone with a higher role needs to verify the task.
-*Have a view of the stats of work.
+Compatibility is a constraint that TaskHub must address. The system needs to work seamlessly on various operating systems and platforms to accommodate its diverse user base. This constraint necessitates rigorous testing and compatibility checks to guarantee a consistent user experience across different environments.
+
+Data security is a non-negotiable constraint. TaskHub must prioritize the security of user data and project information. Compliance with data protection regulations and the implementation of robust security measures are essential to maintain user trust and safeguard sensitive information.
+
+Scalability is another key constraint. As the user base grows, TaskHub must remain scalable, capable of handling increased data and user loads without compromising performance. This constraint requires ongoing monitoring and optimization to ensure a seamless user experience as the system expands.
+
+TaskHub must navigate the challenge of accommodating users with varying levels of technical expertise. While the system aims to be user-friendly, this constraint highlights the need for user-centric design and comprehensive support to ensure that all users can effectively utilize the application.
 
 
-## 1.4. Scope
-The scope software is about anyone in the world who wants to manage an individual or a team project, could be used by a group of people or big companies, it's enough to manage tasks, times and objectives of a project in the easiest way.
-## 1.5. Definitions
-Project management:  project administrators are responsible for various administrative tasks related to the project. These can include documentation, organizing meetings, managing budgets and implementing time management skills to help the team stay on track.
-Web application: a web application is software that runs in the web browser. Businesses have to exchange information and provide services remotely.
-Task: A task is a set of preconfigured steps that guide you and other users through a workflow or business process. A task can be used to implement a best practice workflow, improve the efficiency of a user workflow, or create a series of interactive tutorial steps.
+
+### 1.3.3. User characteristics
+As we said previously, TaskHub is available for every kind of user who wants or needs to work on a project, regardless of any condition and difficulty. 
+
+Users may have different levels of education, ranging from those with basic education to highly educated users with advanced degrees. The product interface and documentation should be designed to be understandable and useful for users with varying levels of education.
+
+Then, the users may have varying levels of experience in project management, from beginners to experts. TaskHub must be flexible enough to cater to the needs of users with different levels of experience, providing useful tools for both newcomers and subject matter experts.
+
+Also, we mentioned that TaskHub promotes the integrities and inclusion in every aspect. We know that some users may have disabilities that affect their interaction with technology. TaskHub must be accessible to users with visual, auditory, or other disabilities and should comply with accessibility standards to ensure that all users can effectively use the product.
+
+At least, the technical aspects of working in a TaskHub project evidently must be taken by the experienced and most highly qualified users, for the correct development and the right structure of those projects.
+
+### 1.2.4. Limitations
+**Regulatory Policies:** 
+
+TaskHub will need to comply with government regulations and policies related to data protection and user privacy. This may include specific compliance requirements, such as adherence to data protection laws.
+
+**Hardware Limitations:**
+
+ TaskHub's performance may be subject to hardware limitations of the devices on which it runs. This includes minimum hardware requirements to ensure adequate performance, such as processor speed, RAM, and disk space.
+
+**Interfaces with Other Applications:** 
+
+TaskHub may require interfaces with other software applications, such as email tools, cloud storage systems, or existing project management software. These interfaces must be designed to ensure efficient and seamless communication
+
+**Parallel Operation:** 
+If TaskHub is used in environments where multiple instances run in parallel, it should be designed to handle this situation effectively, avoiding conflicts and ensuring uninterrupted operation.
+
+**Audit Functions:** 
+
+To ensure traceability and accountability, TaskHub may require audit functions that log user actions and changes in projects.
+
+**Control Functions:**
+
+TaskHub may require control functions to ensure that only authorized users have access to certain parts of the system or to manage user permissions and roles effectively.
+
+**Signal Handshake Protocols:**
+
+In communications between TaskHub and other systems, signal handshake protocols may be necessary to ensure reliable data transfer, at the moment we are not giving technical details about it.
+
+**Quality Requirements:** 
+
+The reliability and quality of TaskHub software are critical. It must meet quality requirements such as high availability, reliability, and adequate response times.
+
+**Application Criticality:**
+
+Depending on the nature of the projects managed in TaskHub, the application may be considered critical for business continuity. This increases the importance of system reliability and security.
+
+**Security Considerations:**
+
+ TaskHub must incorporate strong security features and practices to protect user data and privacy and to prevent cyber threats.
+
+**Physical/Mental Considerations:** 
+
+TaskHub's user interface must be designed with consideration for users' physical and mental aspects, ensuring it is easy to use and does not cause excessive fatigue or confusion.
+
+## 1.4. Defintions
+* **APIs:** is a set of rules and protocols that allows different computer applications to communicate with each other. In essence, an API acts as an intermediary that enables two different programs or systems to exchange data and work together effectively.
+
+* **AIs:** Artificial Intelligence refers to the simulation of human intelligence processes by computer systems and machines, particularly in the ability to learn, reason, make decisions, understand natural language, and perform specific tasks autonomously.
+
+* **Databases:** it refers to organized and structured collections of data that are systematically stored on a computer or another data storage device. These data can be of various types, such as text, numbers, images, videos, or other formats, and they are stored in a way that makes it easy to access, manage, and retrieve them when needed.
+
+* **Documentation:** it refers to the set of records, descriptions, instructions, and written or digital explanations that provide detailed information about a subject, process, system, product, or any other object of interest. The primary purpose of documentation is to facilitate understanding, use, implementation, or maintenance of something.
+
+* **IOTs:** Internet of Things refers to the network of physical devices, objects, and other elements that are connected to the internet and can communicate with each other and computer systems to collect and share data.
+
+* **Project management:**  project administrators are responsible for various administrative tasks related to the project. These can include documentation, organizing meetings, managing budgets and implementing time management skills to help the team stay on track.
+
+* **Task:** A task is a set of preconfigured steps that guide you and other users through a workflow or business process. A task can be used to implement a best practice workflow, improve the efficiency of a user workflow, or create a series of interactive tutorial steps.
+
+* **Web application:** a web application is software that runs in the web browser. Businesses have to exchange information and provide services remotely.
+
+
 ## 1.6. User stories
 * Users can create a project of projects and include persons.
 * Users can link the project with a calendar.
