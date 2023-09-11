@@ -27,6 +27,7 @@ TaskHub is a software application designed to offer versatility, optimization, a
 
 **Requirements of the Larger System**: while TaskHub is a standalone application, it may be part of a broader project management tools ecosystem. The requirements of that larger system should be considered when designing and developing TaskHub to ensure interoperability and smooth integration with software, hardware, libraries, AIs, IOTs, and many others.
 
+
 **Interfaces with the Larger System:** we will identify key interfaces between TaskHub and other components of the larger system, such as collaboration tools, data storage systems, or any other software related to project management.
 
 **Block Diagram:** we will create a block diagram showing the main components of the larger system, how they interconnect, and the external interfaces that TaskHub will use to interact with these components.
