@@ -83,7 +83,7 @@ Also, we mentioned that TaskHub promotes the integrities and inclusion in every 
 
 At least, the technical aspects of working in a TaskHub project evidently must be taken by the experienced and most highly qualified users, for the correct development and the right structure of those projects.
 
-### 1.2.4. Limitations
+### 1.3.4. Limitations
 **Regulatory Policies:** 
 
 TaskHub will need to comply with government regulations and policies related to data protection and user privacy. This may include specific compliance requirements, such as adherence to data protection laws.
@@ -161,7 +161,10 @@ TaskHub's user interface must be designed with consideration for users' physical
 * When the task is 100%, the user can move it to status approval, and someone with a higher role needs to verify the task.
 * Users can have a view of the stats of work.
 
-# 2. Specific Requirements
+# 2. References
+We were investigating different models of interfaces in two kinds of ways. First of all, we search websites which have the organization and design that we are looking for, in addition to the characteristics already mentioned such as simplicity, accessibility, etc. We figured out that websites like “Lucidchart” contain all those characteristics that we are looking for in our project, and we want to implement something similar as a base.
+
+
 ## 2.1. Interfaces sketch
 Will have a side panel with all settings and have in the middle of the screen have kind card layouts with all the projects and in the upper part of the layouts settings of the project.
 Inside the project page will see and add to create layouts with the task and  side panel too
