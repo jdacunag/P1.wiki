@@ -34,9 +34,9 @@ TaskHub is a software application designed to offer versatility, optimization, a
 
 **How TaskHub will operate:**
 
-**System Interfaces:** TaskHub must effectively communicate with other systems and tools within the project management environment. The main goal of our project as we said is that the web application will be as simplified as possible for the accessibility of every kind of user.
+**System Interfaces:** TaskHub must effectively communicate with other systems and tools within the project management environment. The main goal of our project as we said is that the web application will be as simplified as possible for the accessibility of every kind of user. At the moment, TaskHub is being implemented in Django virtual environment and we are integrating React for improve the user experience.
 
-**User Interfaces:** TaskHub's user interface will be designed to be straightforward to ensure accessibility and ease of use for all users, regardless of their technical expertise. In general terms, the first thing that the user will see when getting into TaskHub is a dashboard with the option of creating a new project or seeing the projects that already exist, and then a button on the up corner to access the configuration of the system.
+**User Interfaces:** TaskHub's user interface will be designed to be straightforward to ensure accessibility and ease of use for all users, regardless of their technical expertise. In general terms, the first thing that the user will see when getting into TaskHub is a dashboard with the option of creating a new project or seeing the projects that already exist, and then a button on the up corner to access the configuration of the system. Tools like React as we mentioned, programming lenguages like Python and the frontend development with CSS and HTML; will help us in structured our ideas of project.
 
 **Hardware Interfaces:** minimum hardware requirements will be specified to efficiently run TaskHub because almost the whole development will be implemented on software technologies, but in order to bring innovation and a new experience for the user there is a chance for working with stuff like IOTs, AIs, etc.
 
