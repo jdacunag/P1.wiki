@@ -9,3 +9,11 @@ We made significant progress on project planning. First and foremost, we had an 
 Afterwards, we held a virtual meeting of approximately 2-3 hours, during which we worked on meanings, research, definitions, sketches, logos, and more. By this point, we had most of the Wiki completed, and all that remained were the final adjustments and revisions to have the first deliverable of our project.
 
 # Week 5
+
+# Week 6
+
+# Week 7
+
+# Week 8
+
+# Week 9
