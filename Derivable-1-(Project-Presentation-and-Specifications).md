@@ -9,8 +9,11 @@ The project that we´re going to develop, build and implementate it’s based on
 * To develop a better way of co-working in a project, with defined roles, versatile tasks and accurate communication. 
 ## 1.2. Scope
 TaskHub will be a software based on the versatility, optimization, and inclusion of different kinds of roles, tasks, abilities, and knowledge; all this is implemented on a project that the users have in mind and want to design. 
+
 Our main goal that we are aiming to achieve with TaskHub application is to integrate a dynamic and accessible tool, not only to software developers and programmers, but to everyone that needs to organize, arrange and support a project. Our project will be characterized by a simple interface with a simplified utility in order to not complicate the users who access the application.
+
 Then with TaskHub we are looking to provide a better state of organization and structure, in order to give the leading users of a project a better visualization of what each person who participates in your project is doing and delivering, without the need for any type of information to be lost.
+
 Finally, TaskHub has the desire to innovate, to provide a different experience to all the users that will use this software and we are always developing ideas for the improvement of our web application, implementing a bunch of technologies and algorithms that let us do that.
 
 ## 1.3. Product overview
