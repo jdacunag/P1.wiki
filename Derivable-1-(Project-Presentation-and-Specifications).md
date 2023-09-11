@@ -329,3 +329,6 @@ For the development and build of our project, TaskHub, we are going to use a pro
 * Html
 * Django
 * Css
+
+## 3.8. High level design
+[[figs/high level desing.png]]
