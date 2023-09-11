@@ -316,7 +316,7 @@ In terms of design, TaskHub must operate within the budgetary and resource limit
 
 Lastly, TaskHub must be compatible with specific platforms (React and Django in our case), such as operating systems and web browsers, based on user needs. This ensures that TaskHub is accessible to a wide range of users who may use different systems and browsers.
 
-## 2.3. Tools sketch
+## 3.7. Development Tools
 For the development and build of our project, TaskHub, we are going to use a programming language easy to understand, well optimized and scalable. Then, we will work with a non-structured database to store the user information and the recordings more dynamically, we are going to use React as framework tool its a plus that we want to add, for the interface and visual we are going to use tools that match and could be used easily with the others, as Django.
 
 * Python
