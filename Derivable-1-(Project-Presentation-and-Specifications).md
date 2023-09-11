@@ -32,7 +32,6 @@ TaskHub is a software application designed to offer versatility, optimization, a
 
 **Block Diagram:** we will create a block diagram showing the main components of the larger system, how they interconnect, and the external interfaces that TaskHub will use to interact with these components.
 
-
 ** How TaskHub will operate:**
 
 **System Interfaces:** TaskHub must effectively communicate with other systems and tools within the project management environment. The main goal of our project as we said is that the web application will be as simplified as possible for the accessibility of every kind of user.
