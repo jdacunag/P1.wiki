@@ -7,6 +7,7 @@ The project that we´re going to develop, build and implementate it’s based on
 * To generate a simplified interface to the understanding of all the users, regardless of their prior knowledge.
 * To provide to the user a space as a briefcase, with all that the user needs for projects, meetings, works, etc.
 * To develop a better way of co-working in a project, with defined roles, versatile tasks and accurate communication. 
+
 ## 1.2. Scope
 TaskHub will be a software based on the versatility, optimization, and inclusion of different kinds of roles, tasks, abilities, and knowledge; all this is implemented on a project that the users have in mind and want to design. 
 
@@ -17,11 +18,30 @@ Then with TaskHub we are looking to provide a better state of organization and s
 Finally, TaskHub has the desire to innovate, to provide a different experience to all the users that will use this software and we are always developing ideas for the improvement of our web application, implementing a bunch of technologies and algorithms that let us do that.
 
 ## 1.3. Product overview
-TaskHub is a software. You can create a work space, assign a task with a limited time to do, the task is assigned to someone in the work team, create other tasks and create a percent bar in which you can follow the progress about the task. You can delete tasks or delete someone from the work team, also can create different types of roles, and assign them to different people in the project team, this helps with the management of the tasks. 
-### 1.3.1. User view
-The user finds a registration then a page with a side panel in which he can create a project and also a part with the layouts of projects, otherwise empty because they have not been created yet.
-Inside the project part you will find another style of layouts, but this time smaller where you can include the tasks for the project.
-The settings do not set up a separate page as they are small and are displayed inside one of these two pages.
+TaskHub was conceived as a response to the growing need for a versatile and accessible project management tool. It was born out of the realization that effective project organization transcends the domain of software development and should be accessible to a diverse range of users and industries.
+
+TaskHub is designed to operate within the broader context of project management and organization. It aligns itself with the digital transformation era, where efficient collaboration and real-time visibility are crucial for project success. Our software integrates seamlessly into various workflows, adapting to the unique needs of each user and project.
+ 
+### 1.3.1. Product Perspective
+TaskHub is a software application designed to offer versatility, optimization, and inclusiveness of various roles, tasks, skills, and knowledge. It is intended for use in projects that users have in mind and wish to design.
+**Requirements of the Larger System**
+While TaskHub is a standalone application, it may be part of a broader project management tools ecosystem. The requirements of that larger system should be considered when designing and developing TaskHub to ensure interoperability and smooth integration with software, hardware, libraries, AIs, IOTs, and many others.
+Interfaces with the Larger System: 
+We will identify key interfaces between TaskHub and other components of the larger system, such as collaboration tools, data storage systems, or any other software related to project management.
+Block Diagram: 
+We will create a block diagram showing the main components of the larger system, how they interconnect, and the external interfaces that TaskHub will use to interact with these components.
+
+ How TaskHub will operate:
+System Interfaces: TaskHub must effectively communicate with other systems and tools within the project management environment. The main goal of our project as we said is that the web application will be as simplified as possible for the accessibility of every kind of user.
+User Interfaces: TaskHub's user interface will be designed to be straightforward to ensure accessibility and ease of use for all users, regardless of their technical expertise. In general terms, the first thing that the user will see when getting into TaskHub is a dashboard with the option of creating a new project or seeing the projects that already exist, and then a button on the up corner to access the configuration of the system.
+Hardware Interfaces: Minimum hardware requirements will be specified to efficiently run TaskHub because almost the whole development will be implemented on software technologies, but in order to bring innovation and a new experience for the user there is a chance for working with stuff like IOTs, AIs,  
+Software Interfaces: TaskHub may require integrations with other software or APIs to extend its functionality, we are looking to integrate all these software tools correctly and optimum; so those tools that give this characteristics are React, SQLite, as an example. Then, for the better quality of our project, we could consider some libraries, APIs and documentations from data analytics softwares, ChatGPT and many more.
+Communication Interfaces: TaskHub must support effective communication between users and other project management applications. It is very important to provide means for all entities working on a taskhub project to communicate efficiently with each other.
+
+Memory: Memory requirements will be established to ensure optimal TaskHub performance.
+Operations: We will describe how TaskHub will function in users' daily operations and how it will adapt to different roles and workflows
+Site Adaptation Requirements: Site adaptation requirements will be considered if TaskHub is implemented in different environments or platforms.
+
 ### 1.3.2. Accessibility
 Here we will list a bunch of ideas about what the user can display and perform in the web application, in order to have a repertoire of how our project will be structured.
 
