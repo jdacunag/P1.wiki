@@ -9,6 +9,7 @@ We made significant progress on project planning. First and foremost, we had an 
 Afterwards, we held a virtual meeting of approximately 2-3 hours, during which we worked on meanings, research, definitions, sketches, logos, and more. By this point, we had most of the Wiki completed, and all that remained were the final adjustments and revisions to have the first deliverable of our project.
 
 # Week 5
+In week 5, we mainly focused on identifying the structure to begin building the functional system of our project. Julian, who has already completed several activities related to more advanced programming topics, provided us with several alternatives, considering that they should be easy to work on and that everyone could contribute equally. Afterward, what we did this week was to consult with the professor about his opinion on how we planned our project in terms of software, databases, frames, etc. Finally, we dedicated ourselves to installing different commands, libraries, and synchronizing repositories so that we could start programming.
 
 # Week 6
 
