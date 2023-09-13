@@ -11,3 +11,6 @@ For the best development of our project, we must continue to research documentat
 Additionally, we need to improve our organization because we have realized that we haven't structured crucial aspects very well, such as assigning specific roles and integrating the work that each team member contributes. This often leads to communication problems that prevent the final product from reflecting everyone's capabilities.
 
 Lastly, we must stay committed to our main task, which is to seek innovation and advance our knowledge to make TaskHub a project with great future potential. We aim for the final product to be highly valued and sought after by various companies.
+
+# Sprint 2
+## Retrospective
