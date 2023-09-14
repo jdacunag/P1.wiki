@@ -38,5 +38,13 @@ In general, our progress included starting with the initial design of the TaskHu
 In terms of meetings, we had an in-person session among ourselves to review our progress and address any technical questions related to the project and programming.
 
 # Week 8
+This week, we encountered some difficulties that affected the team's integration with the project. What happened was that every time Juan Diego performed a git pull, certain files were duplicated, causing errors in the project's execution. However, we were able to resolve this issue by taking additional steps when performing the pull, although the idea is to fix this completely.
+
+In addition to this, we held two sessions, one virtual and one in-person, in which we integrated everything we have so far, attempted to address issues with git pull, and clarified doubts and questions regarding technical aspects.
+
+Finally, the progress we made this week included finalizing the database tables, initiating the integration of the frontend with the backend, and making corrections to previous deliveries to ensure that nothing is left pending.
 
 # Week 9
+In week 9, we were able to notice significant progress in the procedures of our project and its intended direction. First of all, we managed to link the frontend with the backend for the most part, at least in the user login section. In addition to this, we edited the backend's structure and connections to ensure that the routes are correctly directed.
+
+In terms of meetings, we had a virtual session in which Julián explained the changes and structures he made in TaskHub. Furthermore, we made progress in software architecture planning, data modeling, and system component development.
