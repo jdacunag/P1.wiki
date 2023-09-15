@@ -46,3 +46,5 @@ We are going to show the sketches of what we want to develop in our finally prod
 [[figs/TaskHubMainDashboardSK1.jpeg]]
 
 # 3. Video
+
+https://eafit.sharepoint.com/sites/p1298/Documentos%20compartidos/General/Recordings/reuni%C3%B3n-20230915_151019-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1
