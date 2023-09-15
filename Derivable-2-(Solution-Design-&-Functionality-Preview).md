@@ -15,4 +15,34 @@ Here is the data modelation of TaskHub, with the tables that we will implement i
 [[figs/DataModel.png]]
 
 # 2. Mockups
+We are going to show the sketches of what we want to develop in our finally product with TaskHub as detailed as possible.
+
+## 2.1. Main Dashboard
+
+[[figs/Mockup2.png]]
+
+## 2.2. Register Account
+
+[[figs/Mockup3.png]]
+
+## 2.3. Login Account
+
+[[figs/Mockup1.png]]
+
+## 2.4. Create a Project
+
+[[figs/Mockup4.png]]
+
+## 2.5. Create/Assign a Task
+
+[[figs/Mockup5.png]]
+
+## 2.6. Main Dashboard (Mobile)
+
+[[figs/Mockup6.png]]
+
+## 2.7. Main Dashboard Mockup (React)
+
+[[figs/TaskHubMainDashboardSK1.jpeg]]
+
 # 3. Video
