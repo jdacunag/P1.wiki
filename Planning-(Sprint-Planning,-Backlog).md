@@ -14,3 +14,10 @@ Lastly, we must stay committed to our main task, which is to seek innovation and
 
 # Sprint 2
 ## Retrospective
+Throughout the progress in this stage of the project and in our application itself, TaskHub, we have noticed some improvements in terms of implementations, design, and functionalities compared to what we had in Sprint 1.
+
+Although we encountered multiple difficulties in synchronizing our programming efforts, making high-level decisions, and addressing technical issues, it's evident that we are highly committed to our final product and will continue to strive for improvement to the best of our abilities.
+
+The combination of knowledge and skills from all three team members has been crucial in getting us to where we are currently. Moreover, we remain open to change and receptive to advice on how to steer our project.
+
+In conclusion, for future implementations, it is of vital importance that we acquire diverse learning and knowledge to leverage in our favor, and ensure that the primary objective we aim to achieve with TaskHub is met.
