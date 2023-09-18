@@ -1,4 +1,6 @@
 # Requirements
+For the requirements that we already done, check the Backlog of TaskHub in Projects section. 
+
 * Users can create a project of projects and include persons.
 
 * Users can link the project with a calendar.
