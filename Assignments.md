@@ -46,3 +46,6 @@ For the requirements that we already done, check the Backlog of TaskHub in Proje
 * In a future implementation, users would have access to a chat with the participants of a project, in order to improve the communication.
 
 # Tasks
+Create the tables for the database model according to the data modeling that we planted.
+
+[[figs/DataModel.png]]
