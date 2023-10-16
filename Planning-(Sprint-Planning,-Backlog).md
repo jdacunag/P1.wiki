@@ -21,3 +21,6 @@ Although we encountered multiple difficulties in synchronizing our programming e
 The combination of knowledge and skills from all three team members has been crucial in getting us to where we are currently. Moreover, we remain open to change and receptive to advice on how to steer our project.
 
 In conclusion, for future implementations, it is of vital importance that we acquire diverse learning and knowledge to leverage in our favor, and ensure that the primary objective we aim to achieve with TaskHub is met.
+
+# Sprint 3
+## Retrospective
