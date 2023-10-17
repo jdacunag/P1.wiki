@@ -15,6 +15,7 @@ Here is the data modelation of TaskHub, with the tables that we will implement i
 [[figs/DataModel.png]]
 # 2. Corporate Image
 ## 2.1. Logotype Presentation
+[[figs/taskhub.png]]
 ## 2.2. Slogan Presentation
 ## 2.3. Implementation of the corporate image
 
