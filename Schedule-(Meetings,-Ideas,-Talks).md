@@ -48,3 +48,12 @@ Finally, the progress we made this week included finalizing the database tables,
 In week 9, we were able to notice significant progress in the procedures of our project and its intended direction. First of all, we managed to link the frontend with the backend for the most part, at least in the user login section. In addition to this, we edited the backend's structure and connections to ensure that the routes are correctly directed.
 
 In terms of meetings, we had a virtual session in which Julián explained the changes and structures he made in TaskHub. Furthermore, we made progress in software architecture planning, data modeling, and system component development.
+
+# Week 10
+
+# Week 11
+
+# Week 12
+
+# Week 13
+# 
