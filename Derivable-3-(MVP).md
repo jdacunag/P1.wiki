@@ -23,7 +23,7 @@ TaskHub, as seen in our logo, is represented by a pyramid divided into several s
 
 ## 2.2. Slogan Presentation
 
-** "Empowering Teams, One Task at a Time" **
+**"Empowering Teams, One Task at a Time"**
 ## 2.3. Implementation of the corporate image
 
 # 3. Video
