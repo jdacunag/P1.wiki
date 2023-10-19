@@ -19,7 +19,7 @@ In this section, we are going to present our logo concept that represents TaskHu
 
 [[figs/taskhub.png]]
 
-[[figs/Captura de pantalla 2023-10-18 192423.png]]
+[[figs/logo_sin_fondo.png]]
 
 TaskHub, as seen in our logo, is represented by a pyramid divided into several sections. We use this model to illustrate TaskHub because our product is fundamentally based on creating projects in which participants take on different roles and proposed activities. Each individual would, therefore, represent a section of a pyramid across various levels of influence within the project itself. Yet, at the same time, each of them is essential for the project to function.
 
@@ -27,7 +27,7 @@ TaskHub, as seen in our logo, is represented by a pyramid divided into several s
 
 **"Empowering Teams, One Task at a Time"**
 
-[[figs/logo_sin_fondo.png]]
+[[figs/Captura de pantalla 2023-10-18 192423.png]]
 
 ## 2.3. Implementation of the corporate image
 
