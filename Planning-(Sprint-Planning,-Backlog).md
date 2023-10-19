@@ -24,3 +24,8 @@ In conclusion, for future implementations, it is of vital importance that we acq
 
 # Sprint 3
 ## Retrospective
+During this sprint, we were able to notice that much of our progress, productivity, and the design of what TaskHub is, got delayed and consequently stalled. 
+
+Despite the fact that we were able to complete many of the functionalities to at least 75% of what our final product will be, in this delivery, it can be observed that in terms of design and web page organization, and "Frontend," there was not significant progress, and in fact, we feel that we are quite behind in that aspect. 
+
+However, we feel that with everything we have in terms of connections, backend, and functionality, we can achieve our main objective almost 100% if we make a greater effort and all work together as a team to integrate all our knowledge and skills to develop a great product like TaskHub.
