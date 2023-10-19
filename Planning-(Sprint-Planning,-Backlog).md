@@ -29,3 +29,10 @@ During this sprint, we were able to notice that much of our progress, productivi
 Despite the fact that we were able to complete many of the functionalities to at least 75% of what our final product will be, in this delivery, it can be observed that in terms of design and web page organization, and "Frontend," there was not significant progress, and in fact, we feel that we are quite behind in that aspect. 
 
 However, we feel that with everything we have in terms of connections, backend, and functionality, we can achieve our main objective almost 100% if we make a greater effort and all work together as a team to integrate all our knowledge and skills to develop a great product like TaskHub.
+
+As a conclusion, we will take all the recommendations that our teacher offered us to organize ourselves properly, and we will always strive for TaskHub to look aesthetically pleasing and integrate the functionalities it has for our next final delivery.
+
+
+
+
+
