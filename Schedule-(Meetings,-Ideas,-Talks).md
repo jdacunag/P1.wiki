@@ -76,9 +76,24 @@ This week, we completed several functionalities that we had pending for TaskHub,
 
 First of all, we connected various routes so that the user can return to the "Home Page" from any other page, improving the user experience we are aiming for. 
 
-In addition to this, we implemented the creation of projects on a single page, allowing a user to create a new project from scratch and, at the same time, review the projects they are involved in under the "View My Projects" section. 
+In addition to this, we implemented the creation of projects on a single page, allowing a user to create a new project from scratch and, at the same time, review the projects they are involved in under the "Ver Mis Proyectos" section. 
 
 This week, we also conducted a virtual session to showcase the aforementioned functionalities and assign tasks for the upcoming delivery.
 
 # Week 13
-# 
+This week, we encountered quite a few challenges and dissatisfaction with our progress on TaskHub. 
+
+First of all, we realized that we still have several functionalities to implement and limited time left to deliver the final product. As a result, we decided that it would be best to concentrate on teamwork to integrate everything. 
+
+Additionally, we discovered an area where we had unknowingly neglected - the web page's design and its structure. We realized that our organization was chaotic, lacking a defined aesthetic, and there was a stagnation in terms of web design. 
+
+Lastly, we noticed that in various aspects, as mentioned, we were falling behind compared to other teams, which undoubtedly led us to reflect on what we need to do for future deliveries.
+
+However, it's not all negative; during this week, we managed to implement several things, such as task creation and assignment within a project, as well as storing them in TaskHub's database. So, in terms of functionalities, we have completed around 70% of the total. 
+
+This week, we had two virtual meetings in which we discussed all the aforementioned issues and set clear objectives for the final delivery. We divided the work as a team: 
+* Julián will be responsible for finishing the remaining functionalities to develop all of them 100%, such as Data Analytics, linking and adding an account to a project from within it, creating a link generator to share the project, and attempting to develop the "Project Of Projects," which involves having multiple projects within a larger macro-project. 
+
+* On the other hand, Juan Diego and Juan Fernando will be in charge of configuring, designing, and organizing everything related to web design, interface development, and user experience enhancement. 
+
+We aim to integrate all of this to ensure the final TaskHub product is realized in the best way possible.
