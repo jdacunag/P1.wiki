@@ -41,3 +41,4 @@ However, we do have images representing TaskHub mockups that do contain the logo
 [[figs/MyProjectsSketch.jpeg]]
 
 # 3. Video
+https://eafit.sharepoint.com/sites/p1298/Documentos%20compartidos/General/Recordings/delivery%203-20231020_153708-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1
