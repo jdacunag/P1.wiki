@@ -36,5 +36,8 @@ Therefore, we have not yet developed the implementation of the logo into our pro
 
 However, we do have images representing TaskHub mockups that do contain the logo, and these were implemented using the React tool. We present them below:
 
+[[figs/MainDashboardSketch1.jpeg]]
+
+[[figs/MyProjectSketch.jpeg]]
 
 # 3. Video
