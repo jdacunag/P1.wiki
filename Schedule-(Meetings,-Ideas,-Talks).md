@@ -72,5 +72,13 @@ We also had the class session where we delved deeper into what we should do in t
 
 # Week 12
 
+This week, we completed several functionalities that we had pending for TaskHub, which were essential for the final product we are going to create. 
+
+First of all, we connected various routes so that the user can return to the "Home Page" from any other page, improving the user experience we are aiming for. 
+
+In addition to this, we implemented the creation of projects on a single page, allowing a user to create a new project from scratch and, at the same time, review the projects they are involved in under the "View My Projects" section. 
+
+This week, we also conducted a virtual session to showcase the aforementioned functionalities and assign tasks for the upcoming delivery.
+
 # Week 13
 # 
