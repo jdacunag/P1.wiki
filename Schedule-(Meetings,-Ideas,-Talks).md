@@ -50,6 +50,22 @@ In week 9, we were able to notice significant progress in the procedures of our 
 In terms of meetings, we had a virtual session in which Julián explained the changes and structures he made in TaskHub. Furthermore, we made progress in software architecture planning, data modeling, and system component development.
 
 # Week 10
+At week 10, our development team focused on making adjustments and refinements at the connection level, as we wanted to enhance the user experience for what TaskHub will become. 
+
+The main thing we did was to start designing various mockups and structures in both React and Balsamiq to connect our ideas and develop them properly.
+
+Specifically, in this week:
+* Julián took several actions in the project's backend, such as creating the hook for the ID to ensure secure navigation, then he e also implemented new libraries and commands for the improvement of TaskHub. 
+
+* Juan Fernando was responsible for designing various interface aspects and pages to better organize the focus of our project. 
+
+* Finally, Juan Diego organized various files and simplified folders to streamline the work and also contributed to several mockup designs.
+
+During this week, we had two fairly brief virtual meetings to synchronize our progress, and we also had a class session in which we exchanged information with the professor and sought recommendations for our project.
+
+
+
+
 
 # Week 11
 
