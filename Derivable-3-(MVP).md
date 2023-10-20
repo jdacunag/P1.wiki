@@ -38,6 +38,6 @@ However, we do have images representing TaskHub mockups that do contain the logo
 
 [[figs/MainDashboardSketch1.jpeg]]
 
-[[figs/MyProjectSketch.jpeg]]
+[[figs/MyProjectsSketch.jpeg]]
 
 # 3. Video
