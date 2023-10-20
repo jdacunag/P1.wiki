@@ -30,5 +30,11 @@ TaskHub, as seen in our logo, is represented by a pyramid divided into several s
 [[figs/Captura de pantalla 2023-10-18 192423.png]]
 
 ## 2.3. Implementation of the corporate image
+With the implementation of the TaskHub logo directly in our web application, we encountered several issues when inserting, editing, and overlaying the image, as it was causing certain aesthetic errors in our opinion. 
+
+Therefore, we have not yet developed the implementation of the logo into our project as such. 
+
+However, we do have images representing TaskHub mockups that do contain the logo, and these were implemented using the React tool. We present them below:
+
 
 # 3. Video
