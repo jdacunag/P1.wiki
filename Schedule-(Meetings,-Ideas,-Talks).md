@@ -63,11 +63,12 @@ Specifically, in this week:
 
 During this week, we had two fairly brief virtual meetings to synchronize our progress, and we also had a class session in which we exchanged information with the professor and sought recommendations for our project.
 
-
-
-
-
 # Week 11
+This week could be described as calm. Overall, we didn't make very significant advances compared to what we've done in previous weeks, but in the end, we continue to implement ideas and share knowledge to improve TaskHub. 
+
+During the week, we had a virtual meeting in which we discussed what was still needed, at least in terms of functionality and responsiveness, in order to focus on design and details to enhance the user experience. 
+
+We also had the class session where we delved deeper into what we should do in the near future and, of course, consulted the professor for suggestions and concerns regarding our project.
 
 # Week 12
 
