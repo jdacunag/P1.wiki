@@ -1,6 +1,6 @@
 # 1. Project Requirements
 
-| Requirement Identifier | Requirement | Developed (Yes/No) |
+| **Requirement Identifier** | **Requirement** | **Developed (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
 | 1.                     | 1.          |                    |
 
