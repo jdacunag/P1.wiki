@@ -6,7 +6,15 @@
 
 # 2. Poster
 # 3. System Design
+## 3.1. Logic View
+## 3.2. Data Model
+## 3.3. Implementation View
+## 3.4. Deployment View
 # 4. Usability Analysis
+
+| **Comment/Observation** | **Possible Improvement Action** | **Improvement Implementation (Yes/No)** |
+| ---------------------- | ----------- | ------------------ |
+| 1.                     | Users can create a project of projects and include persons |                    |
 # 5. Future Work
 # 6. Video
 
