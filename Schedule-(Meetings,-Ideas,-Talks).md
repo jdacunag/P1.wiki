@@ -97,3 +97,9 @@ This week, we had two virtual meetings in which we discussed all the aforementio
 * On the other hand, Juan Diego and Juan Fernando will be in charge of configuring, designing, and organizing everything related to web design, interface development, and user experience enhancement. 
 
 We aim to integrate all of this to ensure the final TaskHub product is realized in the best way possible.
+
+# Week 14
+
+# Week 15
+
+# Week 16
