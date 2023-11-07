@@ -12,13 +12,14 @@
 | 1.                     | When the task is 100%, the user can move it to status approval, and someone with a higher role needs to verify the task |                    |
 | 1.                     | Users can have a view of the stats of work |                    |
 | 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
-| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
-| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
-| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
-| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
-| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
-| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
-| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users could access the configuration interface, for editing the usage, aspect and accessibility of the different things in TaskHub |                    |
+| 1.                     | The users which manage a project could change the role that a participant of it had at first |                    |
+| 1.                     | Users can access the projects they are added to or involved in directly from the main dashboard |                    |
+| 1.                     | Users could exit from a project |                    |
+| 1.                     | Users can consult the TaskHub user manual or the FAQ section for its use |                    |
+| 1.                     | In a future implementation, users would create an account for TaskHub, using an e-mail, phone number, etc |                    |
+| 1.                     | In a future implementation, users would access their accounts in TaskHub, in order to save the projects there |                    |
+| 1.                     | In a future implementation, users would have access to a chat with the participants of a project, in order to improve the communication |                    |
 # 2. Poster
 # 3. System Design
 ## 3.1. Logic View
