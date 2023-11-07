@@ -4,13 +4,21 @@
 | ---------------------- | ----------- | ------------------ |
 | 1.                     | Users can create a project of projects and include persons |                    |
 | 1.                     | Users can link the project with a calendar |                    |
-| 1.                     | Users can link the project with a calendar |                    |
-| 1.                     | Users can link the project with a calendar |                    |
-| 1.                     | Users can link the project with a calendar |                    |
-| 1.                     | Users can link the project with a calendar |                    |
-| 1.                     | Users can link the project with a calendar |                    |
-| 1.                     | Users can link the project with a calendar |                    |
-
+| 1.                     | Users can implement a percent bar to follow the process of the members of a project |                    |
+| 1.                     | Users can create a task table |                    |
+| 1.                     | Users can put a background image for the table |                    |
+| 1.                     | Users can create a limit of delivery time to do a task |                    |
+| 1.                     | Users can change the people who are assigned to a task|                    |
+| 1.                     | When the task is 100%, the user can move it to status approval, and someone with a higher role needs to verify the task |                    |
+| 1.                     | Users can have a view of the stats of work |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
+| 1.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) |                    |
 # 2. Poster
 # 3. System Design
 ## 3.1. Logic View
