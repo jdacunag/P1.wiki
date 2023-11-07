@@ -24,8 +24,20 @@
 # 3. System Design
 ## 3.1. Logic View
 ## 3.2. Data Model
+Here is the data modelation of TaskHub, with the tables that we will implement in the whole project.
+
+[[figs/DataModel.png]]
+
 ## 3.3. Implementation View
+Here we will present the component diagram, with the components of Accounts, Tasks, Projects, Main Page and Data Analytics from TaskHub.
+
+[[figs/ComponentDiagram.png]]
+
 ## 3.4. Deployment View
+Here we will present the deployment diagram asociated with TaskHub.
+
+[[figs/DepDiagram.png]]
+
 # 4. Usability Analysis
 
 | **Comment/Observation** | **Possible Improvement Action** | **Improvement Implementation (Yes/No)** |
