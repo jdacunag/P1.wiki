@@ -42,7 +42,7 @@ Here we will present the deployment diagram asociated with TaskHub.
 
 | **Comment/Observation** | **Possible Improvement Action** | **Improvement Implementation (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
-| 1.                     | Users can create a project of projects and include persons |                    |
+| The general idea of the product is well implemented, but the protocol of the accesibility has to be more simplfied                    | Users can create a project of projects and include persons | Yes                   |
 # 5. Future Work
 # 6. Video
 
