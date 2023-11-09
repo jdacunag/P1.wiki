@@ -82,5 +82,17 @@ In summary, we need to implement many of the requirements we had initially plann
 
 Now, thinking about a future development in which we can continue working on TaskHub as a product entirely our own, dedicating effort, time, and knowledge, we have considered many aspects that could increase the scalability of the web application. We'll mention some, but creativity and inspiration to think of new things will never be lacking.
 
+* Implement an internal chat so that project members can share, interact, and communicate with each other. This implementation requires various scalability factors for TaskHub's product, including database and design considerations. For a future implementation, it would be excellent for enhancing the user experience.
+
+* Design a mobile application without the need for a browser. This implementation would be on a larger scale, involving many technical aspects requiring development personnel, significant time, permissions, etc.
+
+* Implement a workspace within the TaskHub web application where many assigned tasks can be performed.
+
+* Implement additional data analysis tools, such as pie charts, bar graphs, predictions, etc.
+
+* Further develop the concept of "Roles" in TaskHub to enable comprehensive analysis of tasks within a project. Roles like observers, evaluators, testers, etc., could be implemented.
+
+* Create a user manual so that people of all backgrounds and experiences can use TaskHub seamlessly.
+
 # 6. Video
 
