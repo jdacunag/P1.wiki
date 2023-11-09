@@ -53,9 +53,9 @@ First and foremost, we plan to finalize the details that we haven't been able to
 
 In summary, we need to implement many of the requirements we had initially planned for our project, such as:
 
-* A user can create a "Project of Projects," in which several projects are contained within a larger one. We believe this could be essential for what TaskHub represents—a versatile and innovative tool. Due to organizational and time constraints, we couldn't implement this feature earlier.
+* A user can create a "Project of Projects," in which several projects are contained within a larger one. We believe this could be essential for what TaskHub represents a versatile and innovative tool. Due to organizational and time constraints, we couldn't implement this feature earlier.
 
-* A user can register and log in to TaskHub with an account from a social network (Facebook, Google, Outlook). We didn't implement this aspect as we felt it wasn't very crucial for the delivery of our product as an MVP. However, it would enhance accessibility.
+* A user can register and log in to TaskHub with an account from a social network (Facebook, Google, Outlook). We didn't implement this aspect as we felt it wasn't very crucial for the delivery of our product as an PMV. However, it would enhance accessibility.
 
 * Each project will have a link that can be shared for other users to join. Due to time constraints, we couldn't develop this idea in TaskHub.
 
