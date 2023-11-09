@@ -61,7 +61,8 @@ Here we will present the deployment diagram asociated with TaskHub.
 
 | **Comment/Observation** | **Possible Improvement Action** | **Improvement Implementation (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
-| The general idea of the product is well implemented, but the protocol of the accesibility has to be more simplfied                    | Users can create a project of projects and include persons | Yes                   |
+| The general idea of the product is well implemented, but the protocol of the accesibility has to be more simplfied | Implement a better entry protocol, where when the user registers or logs in, TaskHub's home page directly displays the projects they have for greater accessibility and ease of use | Yes                   |
+| The design of the page needs to improve, as it does not feel fresh, and the aesthetics may change | Implement a better entry protocol, where when the user registers or logs in, TaskHub's home page directly displays the projects they have for greater accessibility and ease of use | Yes                   
 
 # 5. Future Work
 
