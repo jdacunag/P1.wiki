@@ -43,28 +43,25 @@ Here we will present the deployment diagram asociated with TaskHub.
 | **Comment/Observation** | **Possible Improvement Action** | **Improvement Implementation (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
 | The general idea of the product is well implemented, but the protocol of the accesibility has to be more simplfied                    | Users can create a project of projects and include persons | Yes                   |
+
 # 5. Future Work
+
+In a future job and product implementation for TaskHub, we would like our process and how it works to truly stand out from other web applications. 
+
+## 5.1. Pending Requirements & Implementations
+First and foremost, we plan to finalize the details that we haven't been able to implement during our time working with TaskHub. We want to conclude this stage by finishing our initial idea and prototypes, paving the way for a new phase.
+
+In summary, we need to implement many of the requirements we had initially planned for our project, such as:
+
+* A user can create a "Project of Projects," in which several projects are contained within a larger one. We believe this could be essential for what TaskHub represents—a versatile and innovative tool. Due to organizational and time constraints, we couldn't implement this feature earlier.
+
+* A user can register and log in to TaskHub with an account from a social network (Facebook, Google, Outlook). We didn't implement this aspect as we felt it wasn't very crucial for the delivery of our product as an MVP. However, it would enhance accessibility.
+
+* Each project will have a link that can be shared for other users to join. Due to time constraints, we couldn't develop this idea in TaskHub.
+
+## 5.2. Future Implementations
+
+Now, thinking about a future development in which we can continue working on TaskHub as a product entirely our own, dedicating effort, time, and knowledge, we have considered many aspects that could increase the scalability of the web application. We'll mention some, but creativity and inspiration to think of new things will never be lacking.
+
 # 6. Video
 
-Users can create a project of projects and include persons.
-Users can link the project with a calendar.
-Users can implement a percent bar to follow the process of the members of a project.
-Users can create a task table.
-Users can put a background image for the table.
-Users can create a limit of delivery time to do a task.
-Users can add notes to a task.
-Users can delete a task.
-Users can delete someone from the project.
-Users can change the limit time to do a task.
-Users can change the people who are assigned to a task.
-Users can create their account with social media or email (Facebook, Gmail, Outlook).
-When the task is 100%, the user can move it to status approval, and someone with a higher role needs to verify the task.
-Users can have a view of the stats of work.
-Users could access the configuration interface, for editing the usage, aspect and accessibility of the different things in TaskHub.
-The users which manage a project could change the role that a participant of it had at first.
-Users can access the projects they are added to or involved in directly from the main dashboard.
-Users could exit from a project.
-Users can consult the TaskHub user manual or the FAQ section for its use.
-In a future implementation, users would create an account for TaskHub, using an e-mail, phone number, etc.
-In a future implementation, users would access their accounts in TaskHub, in order to save the projects there.
-In a future implementation, users would have access to a chat with the participants of a project, in order to improve the communication.
