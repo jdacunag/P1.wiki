@@ -1,8 +1,8 @@
 # 1. Project Requirements
 
 | **Requirement Identifier** | **Requirement** | **Developed (Yes/No)** |
-| ---------------------- | ----------- | ------------------ | No
-| 1.                     | Users can create a project of projects and include persons |                    |
+| ---------------------- | ----------- | ------------------ |
+| 1.                     | Users can create a project of projects and include persons | No                   |
 | 2.                     | Users can link the project with a calendar |                    | Yes
 | 3.                     | Users can implement a percent bar to follow the process of the members of a project | No                   |
 | 4.                     | Users can create a task table | Yes                   |
@@ -16,10 +16,10 @@
 | 12.                     | The users which manage a project could change the role that a participant of it had at first | Yes                   |
 | 13.                     | Users can access the projects they are added to or involved in directly from the main dashboard |Yes                    |
 | 14.                     | Users could exit from a project | Yes                   |
-| 15.                     | Users can consult the TaskHub user manual or the FAQ section for its use |No                    |
+| 15.                     | Users can consult the TaskHub user manual or the FAQ section for its use | No                    |
 | 16.                     | In a future implementation, users would create an account for TaskHub, using an e-mail, phone number, etc | Yes                   |
 | 17.                     | In a future implementation, users would access their accounts in TaskHub, in order to save the projects there | Yes                   |
-| 18.                     | In a future implementation, users would have access to a chat with the participants of a project, in order to improve the communication |No                    |
+| 18.                     | In a future implementation, users would have access to a chat with the participants of a project, in order to improve the communication | No                    |
 # 2. Poster
 # 3. System Design
 ## 3.1. Logic View
