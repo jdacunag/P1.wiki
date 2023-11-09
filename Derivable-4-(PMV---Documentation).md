@@ -29,7 +29,9 @@ Here is the data modelation of TaskHub, with the tables that we will implement i
 [[figs/DataModel.png]]
 
 ### 3.2.1. Data Dictionary
-| User |
+| **User** |
+| -------- |
+| Name | Type | Description | Restriction |
 ## 3.3. Implementation View
 Here we will present the component diagram, with the components of Accounts, Tasks, Projects, Main Page and Data Analytics from TaskHub.
 
