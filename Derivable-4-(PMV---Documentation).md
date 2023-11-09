@@ -94,6 +94,7 @@ Here we will present the deployment diagram asociated with TaskHub.
 | The design of the page needs to improve, as it does not feel fresh, and the aesthetics may change | Change the layout of the page to one we consider better, with smoother patterns and more up-to-date | Yes |
 | An interface can be added in which, when creating a project or task, a message such as "Project/Task created successfully" appears | Implement said interface with the message | In development |
 | It would be essential to be able to edit and delete a project or task | Implement these actions with buttons and protocols in the backend | In development |
+| It would be essential to be able to edit and delete a project or task | Implement the share link in a single project | No |
                   
 
 # 5. Future Work
