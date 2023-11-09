@@ -29,6 +29,10 @@
 # 2. Poster
 # 3. System Design
 ## 3.1. Logic View
+Here we will present the Class Diagram of TaskHub.
+
+[[figs/DiagramaClasesP1.png]]
+
 ## 3.2. Data Model
 Here is the data modelation of TaskHub, with the tables that we will implement in the whole project.
 
