@@ -3,13 +3,13 @@
 | **Requirement Identifier** | **Requirement** | **Developed (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
 | 1.                     | Users can create a project of projects and include persons | No                   |
-| 2.                     | Users can link the project with a calendar |                    | Yes
-| 3.                     | Users can implement a percent bar to follow the process of the members of a project | No                   |
+| 2.                     | Users can link the project with a calendar | Yes                   | 
+| 3.                     | Users can implement a percent bar to follow the process of the members of a project | In development                  |
 | 4.                     | Users can create a task table | Yes                   |
-| 5.                     | Users can put a background image for the table |No                    |
+| 5.                     | Users can put a background image for the table | Yes                    |
 | 6.                     | Users can create a limit of delivery time to do a task | Yes                   |
 | 7.                     | Users can change the people who are assigned to a task| Yes                   |
-| 8.                     | When the task is 100%, the user can move it to status approval, and someone with a higher role needs to verify the task |                    |
+| 8.                     | When the task is 100%, the user can move it to status approval, and someone with a higher role needs to verify the task | No                    |
 | 9.                     | Users can have a view of the stats of work | Yes                   |
 | 10.                     | Users can create their account with social media or email (Facebook, Gmail, Outlook) | No                   |
 | 11.                     | Users could access the configuration interface, for editing the usage, aspect and accessibility of the different things in TaskHub | Yes                   |
@@ -20,6 +20,12 @@
 | 16.                     | In a future implementation, users would create an account for TaskHub, using an e-mail, phone number, etc | Yes                   |
 | 17.                     | In a future implementation, users would access their accounts in TaskHub, in order to save the projects there | Yes                   |
 | 18.                     | In a future implementation, users would have access to a chat with the participants of a project, in order to improve the communication | No                    |
+| 19.                     | Users can change the limit time to do a task | Yes                    |
+| 20.                     | Users can add notes to a task | In development                    |
+| 21.                     | Users can delete a task | Yes                   |
+| 22.                     | Users can delete someone from the project | No                 |
+
+
 # 2. Poster
 # 3. System Design
 ## 3.1. Logic View
@@ -34,18 +40,41 @@ Here we will present the Data Dictionary from the Data Model of TaskHub (Just fo
 ### User
 | Name | Type | Description | Restriction |
 | ---- | ---- | ----------- | ----------- |
+| id | integer | Number-code assigned to the user when creates an account | primary key, not null |
+| e-mail | varchar(40) | email address identifier for the user | alternative key, not null |
+| username | varchar(40) | username that the user create for recognition | not null |
+| password | varchar(35) | password for the access to the user account | not null |
+| role | varchar(30) | the rank or purpose of an user in TaskHub | nullable |
 
 ### Project
 | Name | Type | Description | Restriction |
 | ---- | ---- | ----------- | ----------- |
+| id | integer | Number-code assigned to a project when is created | primary key, not null |
+| user_id | integer | Number-code assigned to the user when creates an account | foreign key, not null |
+| name | varchar(30) | name assigned to the project | not null |
+| start_date | date | the starting date of a project | not null |
+| finish_date | date | the finishing suposed date to a project | not null |
+| description | varchar(200) | the description of what is the project about | not null |
 
 ### Task
 | Name | Type | Description | Restriction |
 | ---- | ---- | ----------- | ----------- |
+| id | integer | Numer-code assigned to a task when is created | primary key, not null |
+| user_id | integer | Number-code assigned to the user when creates an account | foreign key, not null |
+| project_id | integer | Number-code assigned to a project when is created | foreign key, not null |
+| name | varchar(30) | name assigned to the task | not null |
+| start_date | date | the starting date of a task | not null |
+| finish_date | date | the finishing suposed date to a project | not null |
+| description | varchar(200) | the description of what is the task about | not null |
 
 ### User_From_Projects
 | Name | Type | Description | Restriction |
 | ---- | ---- | ----------- | ----------- |
+| id | integer | Number assigned to link a User with a Project | primary key, not null |
+| user_id | integer | Number-code assigned to the user when creates an account | foreign key, not null |
+| project_id | integer | Number-code assigned to a project when is created | foreign key, not null |
+| role | varchar(30) | the rank or purpose of an user in TaskHub | nullable |
+| permissions | varchar(50) | the oermissions of a user to access to his respective project | not null |
 
 ## 3.3. Implementation View
 Here we will present the component diagram, with the components of Accounts, Tasks, Projects, Main Page and Data Analytics from TaskHub.
@@ -64,6 +93,7 @@ Here we will present the deployment diagram asociated with TaskHub.
 | The general idea of the product is well implemented, but the protocol of the accesibility has to be more simplfied | Implement a better entry protocol, where when the user registers or logs in, TaskHub's home page directly displays the projects they have for greater accessibility and ease of use | Yes                   |
 | The design of the page needs to improve, as it does not feel fresh, and the aesthetics may change | Change the layout of the page to one we consider better, with smoother patterns and more up-to-date | Yes |
 | An interface can be added in which, when creating a project or task, a message such as "Project/Task created successfully" appears | Implement said interface with the message | In development |
+| It would be essential to be able to edit and delete a project or task | Implement these actions with buttons and protocols in the backend | In development |
                   
 
 # 5. Future Work
