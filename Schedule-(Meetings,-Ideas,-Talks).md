@@ -99,7 +99,31 @@ This week, we had two virtual meetings in which we discussed all the aforementio
 We aim to integrate all of this to ensure the final TaskHub product is realized in the best way possible.
 
 # Week 14
+This week, we implemented details that were pending to at least finish the majority of functionalities we wanted to have with TaskHub. These include:
+
+* Between Julián and Juan Diego, we worked on the cards for when a project is created in TaskHub. In addition to this, we created cards when a task is created in a project, adding images and details to organize them.
+
+* Juan Fernando organized and modified aspects of the registration and login, as well as the TaskHub homepage, with improved aesthetics and symbols to better represent things.
+
+Finally, we would like to mention that this week we conducted two virtual sessions in which we shared the changes we made and discussed what we would need to implement to finish our final product.
 
 # Week 15
+This week, we started by analyzing and watching some YouTube videos that would help us further organize our design and implementation ideas with TaskHub. After that, Julián informed us to install the latest library that we will use in our project. In terms of each team member:
+
+* Julián continued making implementations and changes at the backend level to connect the latest features of the system.
+
+* Juan Diego edited and organized the designs of the "create projects" and "create tasks" pages to present them in a more polished and scalable way.
+
+* Juan Fernando continued editing the design of the home page with better implementations.
+
+Throughout the week, we had 5 virtual meetings to review our progress and link that knowledge with another subject (Software Engineering). Additionally, we had a face-to-face meeting with the professor for guidance and to receive ideas for our final product.
 
 # Week 16
+
+This week can be characterized as a chaotic one for our work team and for TaskHub as a whole. 
+
+Initially, we noticed significant progress in our previous deliveries, as reflected in the review of weeks 14 and 15. 
+
+However, we felt that we could make drastic changes to both the website design and the TaskHub backend, especially on Julián's part. Therefore, almost all implementations this week were carried out by him, resulting in notable changes in the page design and its connections. These changes have made our product very different from what it was just a few weeks ago.
+
+Throughout the week, we held three virtual meetings to communicate the drastic changes we were making to our product and to organize ourselves for the final presentation.
