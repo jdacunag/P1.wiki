@@ -34,6 +34,19 @@ As a conclusion, we will take all the recommendations that our teacher offered u
 
 # Sprint 4
 ## Retrospective
+This sprint was full of drastic changes, new experiences, and many lessons learned. 
 
+To begin with, as a team, we all carried out our respective development tasks with TaskHub: designing the web application, connecting backend aspects, improving the user experience, etc. 
 
+However, we noticed a moment of inspiration and decided to make the final effort to deliver an innovative, different, and functional product, just as we envisioned with TaskHub. Consequently, we opted to make significant changes throughout our entire product, including backend, frontend, design, and the overall image of TaskHub.
+
+For this, Juan Fernando, Julián, and Juan Diego joined forces to carry out all the changes and implementations we believed were pending. Additionally, we incorporated new tools and made changes to our entire product to finalize it for our final delivery.
+
+We want to conclude this project and product, TaskHub, by mentioning that thanks to this endeavor, we acquired multiple skills. 
+
+These range from organizing teamwork for web development, learning about software architecture and design techniques and patterns, pure programming skills, user experience, product marketing, virtual environments, deployments, and much more. 
+
+We feel that we have taken a significant step in our progress in the field of systems engineering and towards our future as graduated engineers. 
+
+We are more than grateful for the process, learning from our mistakes, and moving forward.
 
