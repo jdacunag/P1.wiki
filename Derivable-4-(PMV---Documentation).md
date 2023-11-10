@@ -135,4 +135,4 @@ Now, thinking about a future development in which we can continue working on Tas
 * Create a user manual so that people of all backgrounds and experiences can use TaskHub seamlessly.
 
 # 6. Video
-
+https://eafit.sharepoint.com/sites/p1298/Documentos%20compartidos/General/Recordings/Reuni%C3%B3n%20Proyecto%20Integrador-20231110_152229-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4
